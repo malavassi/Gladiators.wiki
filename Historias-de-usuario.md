@@ -4,7 +4,7 @@
 3. Yo como jugador quiero que el cliente sea solo de despliegue para que sea más liviano.
 4. Yo como jugador quiero ver los atributos de los dos gladiadores que entran a la zona de intimidación para conocer los mismos.
 5. Yo como jugador quiero saber el tiempo que tardó cada gladiador para encontrar la ruta hacia la entrada al coliseo.
-6. Yo como jugador quiero visualizar un gráfico que me permita seguir el la mejoría por generaciones para analizar el progreso por cada generación.
+6. Yo como jugador quiero visualizar un gráfico que me permita seguir la mejoría por generaciones para analizar el progreso por cada generación.
 7. Yo como jugador quiero que la simulación se detenga cuando un gladiador salga de la zona de intimidación para finalizarla.
 # Gestión de gladiadores
 8. Yo como jugador quiero que haya dos poblaciones de gladiadores para que exista un punto de comparación.
