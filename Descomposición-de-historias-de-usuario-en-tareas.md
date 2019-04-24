@@ -30,9 +30,9 @@
 * Desplegar los tiempos, gráficos y demás información final para la comparación absoluta.
 # Gestión de gladiadores
 > ## 8
-* Crear la clase Población y definir sus proporciones.
-* Crear la clase Gladiador.
-* Construir 2 instancias de Población con un número predefinido de gladiadores.
-## 9
-* Crear la clase gladiador con distintos atributos.
+> * Crear la clase Población y definir sus proporciones.
+> * Crear la clase Gladiador.
+> * Construir 2 instancias de Población con un número predefinido de gladiadores.
+> ## 9
+> * Crear la clase gladiador con distintos atributos.
 > * 
