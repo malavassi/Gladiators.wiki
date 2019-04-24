@@ -24,3 +24,8 @@
 * Parametrizar la información del registro de avance generacional.
 * Generar un gráfico de algún tipo fácil de interpretar basado en los promedios calculados.
 * Representar el gráfico al final del juego, cuando ambos gladiadores de las poblaciones hayan llegado a la salida.
+## 7
+* Recibir un flag o condición de finalización del server cuando ambos gladiadores lleguen a la salida.
+* Detener generación de estructuras y demás elementos del juego.
+* Desplegar los tiempos, gráficos y demás información final para la comparación absoluta.
+# Gestión de gladiadores
