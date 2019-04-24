@@ -1,4 +1,4 @@
-# GUI (1,2,3,31,32,33)
+# GUI
 1. Yo como jugador quiero que el juego esté ambientado en la antigua Roma para darle un tema.
 2. Yo como jugador quiero que la simulación esté implementada en una aplicación de escritorio para usarlo en mi computadora.
 3. Yo como jugador quiero que el cliente sea solo de despliegue para que sea más liviano.
