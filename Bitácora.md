@@ -9,6 +9,18 @@
 * Correcciones en lista enlazada.
 * Avance en A*.
 * Versión funcional de A*.
+### 7/5/2019
+* Unificación de los algoritmos genético, A* y Backtracking.
+* Optimización de algoritmos de búsqueda para funcionar con un mismo conjunto de parámetros.
+### 8/5/2019
+* Creación de una lógica rudimentaria como base para la lógica final del juego.
+* Formulación del formato JSON, creación del server y la base para el objeto enviable.
+### 14/5/2019
+* Arreglos en algoritmo A* y creación de clase ejecutable principal.
+* Correcciones en estructura principal del server.
+### 15/5/2019
+* JSON funcional y envío de datos al cliente, sobre todos los cambios secuenciales en el juego.
+* Cálculo de rutas dinámicas en cualquier iteración del juego.
 
 # Kevin
 1/5/2019: Inicio de la interfaz, creación de las clases base
