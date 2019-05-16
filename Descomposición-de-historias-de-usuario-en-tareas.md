@@ -109,7 +109,7 @@
 * 
 * 
 * 
-Yo como jugador quiero que cada generación sea mejor a la anterior para que haya mayor probabilidad de superar la zona de intimidación.
+30. Yo como jugador quiero que cada generación sea mejor a la anterior para que haya mayor probabilidad de superar la zona de intimidación.
 # Búsqueda de ruta
 32. Yo como jugador quiero que un gladiador use el algoritmo Pathfinding A* para encontrar la salida de manera diferente.
 33. Yo como jugador quiero que el otro gladiador use el algoritmo de Backtracking para poder comparar resultados.
