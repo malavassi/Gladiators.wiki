@@ -45,7 +45,7 @@
 
 15/5/2019: Continuación de la conexión
 
-#Fabian
+# Fabian
 
 6/5/2019: Generaciones esperadas de supervivencia
 
