@@ -30,3 +30,6 @@ Mientras hayan elementos en la lista abierta, los evalua de la siguiente manera:
 * Para el cálculo de el heurístico H, se utilizó la fórmula de la distancia euclideana, que es la fórmula para calcular la distancia entre dos puntos en un plano.
 * El peso de cada casilla es la suma de la función F y el heurístico H.
 * La función principal que calcula el camino, retorna si hay algún camino posible al goal.
+
+# Backtracking
+* Se utiliza una lista para almacenar casillas visitadas y otra para armar la ruta, en cada paso se verifica cuales casillas vecinas estan disponibles y el algoritmo elige alguna de ellas para moverse, si en algun momento este se queda sin casillas disponibles entonces retrocede recursivamente hasta una casilla de la cual pueda partir.
