@@ -1,5 +1,22 @@
 # Algoritmo genético
-* 
+
+Mediante la clase Población:
+
+-Crea la nueva generacion
+CROSSOVER
+    En atributo LinkedList<Gladiator*> to_reproduce = reproducibles;  // Esta es la lista donde va a guardar a los menes que hay que reproducir
+Elijo dos padres (esta asegurado que sera random porque la lista se aleatoriza cada vez que corre la funcion)
+Revisa que ambos existan, si no existe uno o ambos, no reproduce, esto porque algunas veces puede que no hayan parejas
+Genero dos numeros random que van a ser los atributos que el primer padre va a pasar al hijo 1
+int attr_pasar1[] = {-1, -1, -1, -1}; // Inicializo en -1 para indicar que no se han asignado
+int attr_pasar2[] = {-1, -1, -1, -1}; // Inicializo en -1 para indicar que no se han asignado
+Setteo los atributos al bebe
+nuevo1->setAtributesI(attr_pasar1); // Setteo los atributos iniciales
+nuevo2->setAtributesI(attr_pasar2);
+
+/ FIN CROSSOVER
+POSTERIORMENTE MUTACION E INVERSIÓN
+
 # A* Algorithm
 Este algoritmo de búsqueda determina el mejor camino posible entre un punto y otro. La implementación básica se hace por medio de una "lista abierta" y una "lista cerrada". En la lista abierta mantiene las casillas contiguas por donde eventualmente podría seguir el camino, mientras que en la lista cerrada guarda el camino que genera. 
 Mientras hayan elementos en la lista abierta, los evalua de la siguiente manera:
