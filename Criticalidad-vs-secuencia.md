@@ -1,1 +1,1 @@
-dd
+![Criticalidad](https://github.com/malavassi/Gladiators/blob/master/Criticalidad.png)
