@@ -60,3 +60,10 @@
 14/5/2019: inicio de pruebas arduino, fixed bugs
 
 15/5/2019: comunicacion serial con arduino listo
+
+# Tomas
+28/4/19: Investigacion Backtracking
+1/5/19: Desarrollo Backtracking
+7/5/19: TXTs y Graficas
+10/5/19: Correcciones
+15/5/19: Conexion con Qt
