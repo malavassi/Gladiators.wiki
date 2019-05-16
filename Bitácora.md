@@ -44,3 +44,19 @@
 14/5/2019: Avance de unión y creación de la clase que maneja JSON
 
 15/5/2019: Continuación de la conexión
+
+#Fabian
+
+6/5/2019: Generaciones esperadas de supervivencia
+
+8/5/2019: Fitness completo
+
+11/5/2019: Arduino.ino listo
+
+12/5/2019: Impresion de Case 
+
+13/5/2019: Soldadura
+
+14/5/2019: inicio de pruebas arduino, fixed bugs
+
+15/5/2019: comunicacion serial con arduino listo
