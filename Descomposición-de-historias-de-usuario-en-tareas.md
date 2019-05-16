@@ -89,7 +89,7 @@
 * Verificar cantidad de torres
 * Verificar acomodo de torres
 * Correr algoritmos de busqueda de ruta con el fin de que haya ruta
-* De no haber, reacomodar torres de manera aleatoria.
+* De no haber ruta, reacomodar torres de manera aleatoria.
 ## 28
 * Identificar si ya han pasado 3 iteraciones
 * Calcular ruta
@@ -106,10 +106,15 @@
 * Componer clase Población de generaciones
 * generar nueva generación luego de efectuar reproduccion de gladiadores
 ## 31
-* 
-* 
-* 
-30. Yo como jugador quiero que cada generación sea mejor a la anterior para que haya mayor probabilidad de superar la zona de intimidación.
-# Búsqueda de ruta
-32. Yo como jugador quiero que un gladiador use el algoritmo Pathfinding A* para encontrar la salida de manera diferente.
-33. Yo como jugador quiero que el otro gladiador use el algoritmo de Backtracking para poder comparar resultados.
+* Crear funcion de fitness
+* Crear atributos para mejorar
+* Crear funcion que mejore atributos
+## 32
+* Crear matriz
+* Crear algoritmo Pathfinding A*
+* Implementar algoritmo Pathfinding A*
+## 33
+Yo como jugador quiero que el otro gladiador use el algoritmo de Backtracking para poder comparar resultados.
+* Crear algoritmo Backtracking
+* Implementar algoritmo Backtracking
+* Comparar resultados entre Pathfinding A* y Backtracking
