@@ -1,2 +1,15 @@
 # Algoritmo genético
 * 
+# A* Algorithm
+Este algoritmo de búsqueda determina el mejor camino posible entre un punto y otro. La implementación básica se hace por medio de una "lista abierta" y una "lista cerrada". En la lista abierta mantiene las casillas contiguas por donde eventualmente podría seguir el camino, mientras que en la lista cerrada guarda el camino que genera. 
+Mientras hayan elementos en la lista abierta, los evalua de la siguiente manera:
+1. Determina cuál casilla tiene el menor peso según una función que determina el "f" de cada una, depende de si es un movimiento diagonal (más pesado) o no; así como un H que le añade peso según se aleja del goal. Al elemento que escoge, lo elimina de la lista abierta.
+2. Genera los posibles sucesores (máximo 8) según la casilla en la que se encuentra (Norte, Sur, Este, Oeste y los intermedios entre sí).
+3. Para cada sucesor:
+  * Si es el goal: añada la casilla y termine la iteración.
+  * Si hay otra casilla con la misma posición en la lista abierta y menor peso, omita esta casilla.
+  * Si hay otra casilla con la misma posición en la lista cerrada y menor peso, omita la casilla; si no, añada este nodo a la lista abierta.
+* Para la función F se utilizó 10 como el valor de peso para los movimientos horizontales y verticales, 14 para los diagonales.
+* Para el cálculo de el heurístico H, se utilizó la fórmula de la distancia euclideana, que es la fórmula para calcular la distancia entre dos puntos en un plano.
+* El peso de cada casilla es la suma de la función F y el heurístico H.
+* La función principal que calcula el camino, retorna si hay algún camino posible al goal.
