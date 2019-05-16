@@ -34,5 +34,62 @@
 > * Crear la clase Gladiador.
 > * Construir 2 instancias de Población con un número predefinido de gladiadores.
 > ## 9
-> * Crear la clase gladiador con distintos atributos.
-> * 
+> * Crear la clase gladiador.
+> * Añadir en forma privada atributos característicos
+> * Añadir en forma publica los métodos getters y setters
+> ## 10
+> * Añadir atributo resistencia al Gladiador
+> * Sumar condición física, inteligencia emocional y fuerza en tronco superior e inferior
+> * Asignar resultado de suma anterior a resistencia
+> ## 11
+> * Crear funcion que genere zona de intimidación segun la cantidad ingresada de filas y columnas.
+> * Seleccionar a los mejores Gladiadores
+> * Introducirlos a la zona de intimidación
+> ## 13
+> * Crear obstaculos
+> * Asignar zona de afectación a cada obstáculo
+> * Reducir resistencia al gladiador al ingresar a zona de intimidación.
+> ## 14
+> * Crear función que genera posiciones aleatorias
+> * Utiliza dicha función para asignar posiciones a las torres iniciales.
+> * Conforme avanza una generación, reasigna con dicha función cada torre.
+> ## 15
+> * Asignar punto de inicio para el ingreso del Gladiador
+> * Asignar punto de salida en la zona de intimidación
+> * Visualizar el movimiento del Gladiador dentro de la zona de intimidación.
+> ## 17
+> * Crear clase gráfica de torres y flechas.
+> * Modelar visualmente los obstáculos como torres.
+> * Relacionar flechas con torres de tal manera que cada torre cuente con interminables flechas a su disposición.
+> ## 18
+> * Crear tres tipos de torres.
+> * Crear tres tipos de flechas (sencilla, con fuego, explosiva).
+> * Relacionar torre con su respectiva flecha.
+> ## 19
+> * Asignar daño ocasionado por fecha sencilla.
+> * Relacionar flecha sencilla con torre sencilla.
+> * Asignar el alcance (1 cuadro alrededor de torre).
+> ## 21
+> * Asignar daño ocasionado por fecha de fuego.
+> * Relacionar flecha de fuego con torre de fuego.
+> * Asignar el alcance (2 cuadros alrededor de torre).
+> ## 23
+> * Asignar daño ocasionado por fecha explosiva.
+> * Relacionar flecha explosiva con torre explosiva.
+> * Asignar el alcance (3 cuadros alrededor de torre).
+> ## 25
+> * Genera posiciones aleatorias para las tres torres a colocar.
+> * Verifica que las posiciones no estén ocupadas.
+> * Colocar tres torres en una posición aleatoria.
+
+
+26. Yo como jugador quiero que los obstáculos disparen cuando el gladiador entra en el área de alcance de los mismos para disminuir su resistencia.
+27. Yo como jugador quiero que siempre haya mínimo un camino por el cual salir de la zona de intimidación para que tenga sentido.
+28. Yo como jugador quiero que cada 3 iteraciones, las torres se muevan con el gladiador para añadirle emoción.
+# Algoritmo genético
+29. Yo como jugador quiero que en cada iteración del juego se elijan los dos mejores gladiadores para que tengan más probabilidades de supervivencia .
+30. Yo como jugador quiero que haya diferentes generaciones de gladiadores para promover la mejora generacional.
+31. Yo como jugador quiero que cada generación sea mejor a la anterior para que haya mayor probabilidad de superar la zona de intimidación.
+# Búsqueda de ruta
+32. Yo como jugador quiero que un gladiador use el algoritmo Pathfinding A* para encontrar la salida de manera diferente.
+33. Yo como jugador quiero que el otro gladiador use el algoritmo de Backtracking para poder comparar resultados.
